@@ -25,6 +25,7 @@ state's official regulations; always confirm with them before you hunt.
 | Louisiana | Louisiana Department of Wildlife and Fisheries, the USDA Forest Service, and the US Fish and Wildlife Service | [Hunting regulations](https://www.wlf.louisiana.gov/page/seasons-and-regulations) |
 | Maine | The Maine Department of Inland Fisheries and Wildlife, the Maine Bureau of Parks and Lands, and the U.S. Census Bureau | [Summary of Maine Hunting Laws](https://www.mefishwildlife.com/laws) |
 | Maryland | Maryland DNR and MD iMAP (parcels, county lines, and aerial photos) | [Guide to Hunting & Trapping](https://dnr.maryland.gov/huntersguide/Pages/default.aspx) |
+| Massachusetts | MassGIS, the Massachusetts Division of Fisheries and Wildlife, the Massachusetts Department of Conservation and Recreation, and the U.S. Census Bureau | [Hunting regulations](https://www.mass.gov/info-details/hunting-and-freshwater-fishing-season-summary) |
 | Michigan | Michigan DNR | [Hunting regulations](https://www.michigan.gov/dnr/managing-resources/laws/regulations) |
 | Minnesota | Minnesota DNR and MnGeo | [Hunting regulations](https://www.dnr.state.mn.us/regulations/hunting/index.html) |
 | Mississippi | Mississippi Department of Wildlife, Fisheries, and Parks, the USDA Forest Service, and the US Fish and Wildlife Service | [Hunting seasons](https://www.mdwfp.com/wildlife-hunting/hunting-seasons-and-bag-limits) |
