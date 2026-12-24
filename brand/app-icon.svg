@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Public Land App</title>
+  <defs>
+    <clipPath id="lens"><circle cx="256" cy="214" r="104"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#14231a"/>
+  <g transform="translate(256 262) scale(.8) translate(-256 -265)">
+  <path d="M256 466 136.3 306.4A150 150 0 1 1 375.7 306.4Z" fill="#ff7a1a"/>
+  <circle cx="256" cy="214" r="104" fill="#1d3326"/>
+  <g clip-path="url(#lens)">
+    <circle cx="300" cy="168" r="24" fill="#f2efe6"/>
+    <path d="M140 222c40-26 76-36 116-20s74 10 116-22v160H140Z" fill="#2e6b45"/>
+    <path d="M206 160l-15 26h30Zm0 12-19 30h38Zm0 14-23 32h46Z" fill="#2e6b45"/>
+    <path d="M240 178l-11 20h22Zm0 10-15 24h30Zm0 12-18 24h36Z" fill="#2e6b45"/>
+    <path d="M140 262c50-24 96-26 140-12s72 6 92-10v100H140Z" fill="#2fbf5b"/>
+    <path d="M140 296c52-14 102-12 150 0s64 4 82-4v60H140Z" fill="#f2efe6"/>
+  </g>
+</g>
+</svg>
