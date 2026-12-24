@@ -22,6 +22,7 @@ state's official regulations; always confirm with them before you hunt.
 | Kansas | Kansas Department of Wildlife and Parks, the Kansas NG911 program and Kansas Geological Survey (aerial photos), and the US Fish and Wildlife Service | [Hunting & Furharvesting Regulations](https://www.ksoutdoors.gov/programs-services/law-enforcement/regulations-statutes/hunting-regulations) |
 | Kentucky | The Kentucky Department of Fish and Wildlife Resources and the U.S. Census Bureau, with aerial photos from KyFromAbove | [Hunting and Trapping Guide](https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf) |
 | Louisiana | Louisiana Department of Wildlife and Fisheries, the USDA Forest Service, and the US Fish and Wildlife Service | [Hunting regulations](https://www.wlf.louisiana.gov/page/seasons-and-regulations) |
+| Maine | The Maine Department of Inland Fisheries and Wildlife, the Maine Bureau of Parks and Lands, and the U.S. Census Bureau | [Summary of Maine Hunting Laws](https://www.mefishwildlife.com/laws) |
 | Maryland | Maryland DNR and MD iMAP (parcels, county lines, and aerial photos) | [Guide to Hunting & Trapping](https://dnr.maryland.gov/huntersguide/Pages/default.aspx) |
 | Michigan | Michigan DNR | [Hunting regulations](https://www.michigan.gov/dnr/managing-resources/laws/regulations) |
 | Minnesota | Minnesota DNR and MnGeo | [Hunting regulations](https://www.dnr.state.mn.us/regulations/hunting/index.html) |
