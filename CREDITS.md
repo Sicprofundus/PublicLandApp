@@ -9,6 +9,7 @@ state's official regulations; always confirm with them before you hunt.
 | State | Land and map data | Official regulations |
 | --- | --- | --- |
 | Alabama | Alabama Department of Conservation and Natural Resources (with the Forever Wild Land Trust), the USDA Forest Service, and the US Fish and Wildlife Service | [Seasons and bag limits](https://www.outdooralabama.com/hunting/seasons-and-bag-limits) |
+| Arizona | The Arizona Game and Fish Department, the Bureau of Land Management, the Arizona State Land Department, and the U.S. Census Bureau | [Hunting regulations](https://www.azgfd.com/hunting/regulations/) |
 | Arkansas | Arkansas Game and Fish Commission, the USDA Forest Service, and the US Fish and Wildlife Service | [Wildlife management areas](https://www.agfc.com/hunting/where-to-hunt/wildlife-management-areas-wmas/) |
 | California | California Department of Fish and Wildlife, the California Protected Areas Database (GreenInfo Network), and the US Fish and Wildlife Service | [Current hunting regulations](https://fgc.ca.gov/Regulations/Current) |
 | Colorado | Colorado Parks and Wildlife and BLM Colorado | [CPW brochures](https://cpw.state.co.us/hunting/big-game) |
