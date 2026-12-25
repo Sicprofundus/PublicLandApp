@@ -45,6 +45,7 @@ state's official regulations; always confirm with them before you hunt.
 | Oklahoma | Oklahoma Department of Wildlife Conservation, and the US Fish and Wildlife Service | [Hunting regulations](https://www.wildlifedepartment.com/hunting/regs) |
 | Oregon | Oregon Department of Fish and Wildlife and the State of Oregon, with aerial photos from the Oregon Statewide Imagery Program | [Hunting regulations](https://myodfw.com/articles/oregon-fishing-hunting-regulations-and-updates) |
 | Pennsylvania | Game Commission and DCNR | [Hunting & Trapping Digest](https://read.nxtbook.com/pgc/huntingtrapping/20262027/cover.html) |
+| Rhode Island | Rhode Island Department of Environmental Management, U.S. Fish and Wildlife Service, and U.S. Census Bureau | [Hunting guide](https://www.eregulations.com/rhodeisland/hunting) |
 | South Carolina | South Carolina Department of Natural Resources, the SC Revenue and Fiscal Affairs Office (aerial photos), and the US Fish and Wildlife Service | [Hunting regulations](https://www.dnr.sc.gov/hunting.html) |
 | South Dakota | South Dakota Game, Fish and Parks | [Hunting regulations](https://gfp.sd.gov/pages/regulations) |
 | Tennessee | Tennessee Wildlife Resources Agency, with aerial photos from TDOT | [Hunting and trapping guide](https://www.tn.gov/twra/hunting/hunting-regulations.html) |
